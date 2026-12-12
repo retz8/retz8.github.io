@@ -35,11 +35,13 @@ export default function ProjectGroups() {
             // 18px between rows.
             className={group.rows ? "flex min-w-0 flex-col gap-[9px]" : "flex min-w-0 flex-col gap-5"}
           >
-            <div className="grid grid-cols-[minmax(0,1fr)] gap-8">
-              {group.cards.map((card) => (
-                <ProjectCard key={card.id} {...card} />
-              ))}
-            </div>
+            {group.cards.length > 0 && (
+              <div className="grid grid-cols-[minmax(0,1fr)] gap-8">
+                {group.cards.map((card) => (
+                  <ProjectCard key={card.id} {...card} />
+                ))}
+              </div>
+            )}
             {group.rows && (
               <div className="flex flex-col">
                 {group.rows.map((row) => (

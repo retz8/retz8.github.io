@@ -17,7 +17,7 @@ const projectGroups: ProjectGroup[] = [
         title: "Spectra",
         url: "https://github.com/retz8/a2ui-spectra",
         description: {
-          en: "DevTools for agents that draw their own UI.",
+          en: "DevTools for agents that draw their own UI",
           ko: "에이전트가 UI를 그리는 과정을 들여다보는 개발 도구",
         },
       },
@@ -26,7 +26,7 @@ const projectGroups: ProjectGroup[] = [
         title: "A2UIVerse",
         url: "https://github.com/retz8/a2uiverse",
         description: {
-          en: "A runtime that composes many agents' UIs into one screen, with a store for its apps.",
+          en: "A runtime that composes many agents' UIs into one screen, with a store for its apps",
           ko: "여러 에이전트의 UI를 한 화면으로 엮는 런타임, 그리고 그 앱들의 스토어",
         },
       },
@@ -35,7 +35,7 @@ const projectGroups: ProjectGroup[] = [
         title: "A2UI GitHub",
         url: "https://github.com/retz8/a2ui-github",
         description: {
-          en: "A browser for generative UI, proven on GitHub.",
+          en: "A browser for generative UI, proven on GitHub",
           ko: "GitHub로 먼저 증명한, Generative UI를 위한 브라우저",
         },
       },
@@ -45,7 +45,7 @@ const projectGroups: ProjectGroup[] = [
         url: "https://github.com/a2ui-project/a2ui/pulls?q=is%3Apr+author%3Aretz8",
         author: { name: "a2ui-project", url: "https://github.com/a2ui-project" },
         description: {
-          en: "OSS contributing to the protocol itself, from its spec to its core SDKs.",
+          en: "OSS contributing to the protocol itself, from its spec to its core SDKs",
           ko: "스펙부터 코어 SDK까지, 오픈소스 기여",
         },
       },
@@ -69,7 +69,7 @@ const projectGroups: ProjectGroup[] = [
         title: "KISA Design System",
         url: "https://umichkisa-ds-docs.vercel.app/",
         description: {
-          en: "A design system with its own docs and forms, now running the site.",
+          en: "A design system with its own docs and forms, now running the site",
           ko: "토큰부터 컴포넌트까지, 지금 학생회 사이트가 쓰는 Design System",
         },
       },
@@ -78,7 +78,7 @@ const projectGroups: ProjectGroup[] = [
         title: "Jobs Curator",
         url: "https://umichkisa.com/jobs",
         description: {
-          en: "Korean internships for students abroad, curated from Wanted.",
+          en: "Korean internships for students abroad, curated from Wanted",
           ko: "유학생도 지원할 수 있는 한국 인턴십만 원티드에서 골라 모은 채용 게시판",
         },
       },
@@ -88,7 +88,7 @@ const projectGroups: ProjectGroup[] = [
         // Pocha needs a login, so the card links to its video demo for now.
         url: "https://drive.google.com/file/d/15WApFGmBsCt1NjQtroZ8BB-2WrWL-PeX/view",
         description: {
-          en: "Order from your phone, pay with Stripe, watch it hit the kitchen live.",
+          en: "Order from your phone, pay with Stripe, watch it hit the kitchen live",
           ko: "휴대폰으로 주문하고 Stripe로 결제하면, 주방 화면에 바로 뜨는 일일 포차 주문 시스템",
         },
       },
@@ -97,16 +97,29 @@ const projectGroups: ProjectGroup[] = [
         title: "umichkisa.com",
         url: "https://www.umichkisa.com",
         description: {
-          en: "Boards, events and tools for Michigan’s Korean students, in one site.",
+          en: "Boards, events and tools for Michigan’s Korean students, in one site",
           ko: "게시판과 행사, 도구까지 담은 한인 학생회 공식 홈페이지",
         },
       },
     ],
   },
   {
-    id: "side",
-    title: "Side projects",
+    id: "developer-tooling",
+    title: "Developer tooling",
+    description: {
+      en: "The coding agents that now write much of our code, where I turn how a team already works, unwritten rules included, into workflows they can follow.",
+      ko: "이제 코드의 상당 부분을 쓰는 코딩 에이전트. 팀이 일하는 방식을, 말로만 전해지던 규칙까지, 에이전트가 따를 수 있는 워크플로로 만듭니다.",
+    },
     cards: [
+      {
+        id: "salmon",
+        title: "Salmon",
+        url: "https://www.skills.sh/retz8/salmon",
+        description: {
+          en: "Agent skills for OSS contribution, taking your fix upstream in a form maintainers will accept",
+          ko: "로컬에서 고친 버그를 머지될 PR로 만들어 주는 에이전트 스킬",
+        },
+      },
       {
         id: "pastiche",
         title: "Pastiche",
@@ -117,6 +130,11 @@ const projectGroups: ProjectGroup[] = [
         },
       },
     ],
+  },
+  {
+    id: "side",
+    title: "Side projects",
+    cards: [],
     rows: [
       {
         title: "Daily Work Harness",

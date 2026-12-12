@@ -8,6 +8,7 @@ import KisaDesignSystemThumb from "./KisaDesignSystemThumb";
 import JobsCuratorThumb from "./JobsCuratorThumb";
 import PochaThumb from "./PochaThumb";
 import UMichKisaThumb from "./UMichKisaThumb";
+import SalmonThumb from "./SalmonThumb";
 import PasticheThumb from "./PasticheThumb";
 
 // Each project card's diagram, by the card's id in data/projectData.ts.
@@ -20,5 +21,6 @@ export const thumbs: Record<string, ComponentType> = {
   "jobs-curator": JobsCuratorThumb,
   pocha: PochaThumb,
   umichkisa: UMichKisaThumb,
+  salmon: SalmonThumb,
   pastiche: PasticheThumb,
 };
