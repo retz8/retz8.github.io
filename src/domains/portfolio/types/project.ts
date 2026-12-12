@@ -39,6 +39,7 @@ export type ProjectGroup = {
   // The organization whose work the group's projects are, when it is not
   // mine alone (a team I am part of).
   author?: Author;
+  // Empty for a group of rows alone.
   cards: ProjectCard[];
   rows?: ProjectRow[];
 };
